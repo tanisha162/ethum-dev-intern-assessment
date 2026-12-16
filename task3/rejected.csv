@@ -1,0 +1,5 @@
+id,reason
+2,invalid_email
+7,invalid_email
+9,invalid_date
+10,missing_email
