@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Task 4 runtime files
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets: never commit these
+.env
